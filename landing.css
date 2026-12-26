@@ -1,0 +1,44 @@
+navbar { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fiexed;
+    top: 0;
+    width: 100%;
+    z-index: 1000 ;
+}
+.navbar nav {
+display: flex;
+gap: 20px;
+}
+.hero {
+ display: flex;
+ justify-content: center;
+align-items: center;
+min-height: 100vh;
+text-align: center;
+}
+.features-grid{
+display: grid;
+grid-template-columns: repeat(3,1fr);
+gap:25px ;
+}
+.testimonials{
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+justify-content: center;
+}
+footer {
+display: flex;
+grid-template-columns: repeat(3,1fr);
+gap: 30px;
+}
+@media (max-width:768px){ .features-grid {
+    grid-template-columns: 1fr;}
+    footer { grid-template-columns: 1fr;
+}
+.navbar { flex-wrap: wrap;
+}
+
+}
